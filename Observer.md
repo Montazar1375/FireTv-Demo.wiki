@@ -232,7 +232,7 @@ subject.detach(observer2);
 subject.someBusinessLogic();
 ```
 
-# OutPut
+## OutPut
 
 ```
 Subject: Attached an observer.
